@@ -1,0 +1,11 @@
+# Thư mục biên dịch của Eclipse
+bin/
+target/
+
+# Thư mục cấu hình cá nhân Eclipse
+.settings/
+.classpath
+.project
+
+# Báo cáo tự sinh của TestNG
+test-output/
